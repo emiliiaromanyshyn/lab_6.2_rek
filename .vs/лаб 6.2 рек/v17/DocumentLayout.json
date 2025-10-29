@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Emilia_2\\source\\repos\\\u043B\u0430\u0431 6.2 \u0440\u0435\u043A\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6854AFD-EF7E-4A67-806A-5C9C57B836C3}|\u043B\u0430\u0431 6.1 \u0440\u0435\u043A\\\u043B\u0430\u0431 6.1 \u0440\u0435\u043A.vcxproj|C:\\Users\\Emilia_2\\source\\repos\\\u043B\u0430\u0431 6.2 \u0440\u0435\u043A\\\u043B\u0430\u0431 6.1 \u0440\u0435\u043A\\\u043B\u0430\u0431 6.1 \u0440\u0435\u043A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B6854AFD-EF7E-4A67-806A-5C9C57B836C3}|\u043B\u0430\u0431 6.1 \u0440\u0435\u043A\\\u043B\u0430\u0431 6.1 \u0440\u0435\u043A.vcxproj|solutionrelative:\u043B\u0430\u0431 6.1 \u0440\u0435\u043A\\\u043B\u0430\u0431 6.1 \u0440\u0435\u043A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D77E2BA7-FA7C-16FA-E93F-9E84F3E3E647}|UnitTest6.2 \u0440\u0435\u043A\\UnitTest6.2 \u0440\u0435\u043A.vcxproj|C:\\Users\\Emilia_2\\source\\repos\\\u043B\u0430\u0431 6.2 \u0440\u0435\u043A\\UnitTest6.2 \u0440\u0435\u043A\\UnitTest6.2 \u0440\u0435\u043A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D77E2BA7-FA7C-16FA-E93F-9E84F3E3E647}|UnitTest6.2 \u0440\u0435\u043A\\UnitTest6.2 \u0440\u0435\u043A.vcxproj|solutionrelative:UnitTest6.2 \u0440\u0435\u043A\\UnitTest6.2 \u0440\u0435\u043A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest6.2 \u0440\u0435\u043A.cpp",
+              "DocumentMoniker": "C:\\Users\\Emilia_2\\source\\repos\\\u043B\u0430\u0431 6.2 \u0440\u0435\u043A\\UnitTest6.2 \u0440\u0435\u043A\\UnitTest6.2 \u0440\u0435\u043A.cpp",
+              "RelativeDocumentMoniker": "UnitTest6.2 \u0440\u0435\u043A\\UnitTest6.2 \u0440\u0435\u043A.cpp",
+              "ToolTip": "C:\\Users\\Emilia_2\\source\\repos\\\u043B\u0430\u0431 6.2 \u0440\u0435\u043A\\UnitTest6.2 \u0440\u0435\u043A\\UnitTest6.2 \u0440\u0435\u043A.cpp",
+              "RelativeToolTip": "UnitTest6.2 \u0440\u0435\u043A\\UnitTest6.2 \u0440\u0435\u043A.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-28T18:07:38.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u043B\u0430\u0431 6.1 \u0440\u0435\u043A.cpp",
+              "DocumentMoniker": "C:\\Users\\Emilia_2\\source\\repos\\\u043B\u0430\u0431 6.2 \u0440\u0435\u043A\\\u043B\u0430\u0431 6.1 \u0440\u0435\u043A\\\u043B\u0430\u0431 6.1 \u0440\u0435\u043A.cpp",
+              "RelativeDocumentMoniker": "\u043B\u0430\u0431 6.1 \u0440\u0435\u043A\\\u043B\u0430\u0431 6.1 \u0440\u0435\u043A.cpp",
+              "ToolTip": "C:\\Users\\Emilia_2\\source\\repos\\\u043B\u0430\u0431 6.2 \u0440\u0435\u043A\\\u043B\u0430\u0431 6.1 \u0440\u0435\u043A\\\u043B\u0430\u0431 6.1 \u0440\u0435\u043A.cpp",
+              "RelativeToolTip": "\u043B\u0430\u0431 6.1 \u0440\u0435\u043A\\\u043B\u0430\u0431 6.1 \u0440\u0435\u043A.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-28T17:42:17.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
